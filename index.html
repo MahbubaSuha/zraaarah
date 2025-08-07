@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Travel Agency</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- Navigation Bar -->
+        <!-- <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="logo.png" alt="Logo"
+                        width="50"></a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active"
+                                href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">About</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">Support</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">Services</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav> -->
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="logo.png" alt="Logo" width="50">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Support</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Services
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+
+                                <li class="dropdown-submenu">
+                                    <a class="dropdown-item dropdown-toggle" href="#">Documentation</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">BRC</a></li>
+                                        <li><a class="dropdown-item" href="#">NID</a></li>
+                                        <li><a class="dropdown-item" href="#">Passport Issue</a></li>
+                                        <li><a class="dropdown-item" href="#">Notary</a></li>
+                                    </ul>
+                                </li>
+                                <li><a class="dropdown-item" href="#">Visa Proceeding</a></li>
+                                <li class="dropdown-submenu">
+                                    <a class="dropdown-item dropdown-toggle" href="#">Ticketing</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Air Ticket</a></li>
+                                        <li><a class="dropdown-item" href="#">Railway Ticket</a></li>
+                                    </ul>
+                                </li>
+                                <li><a class="dropdown-item" href="#">Hajj</a></li>
+                                <li><a class="dropdown-item" href="#">Umrah</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-3">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="bi bi-facebook"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="bi bi-twitter"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="bi bi-instagram"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="bi bi-youtube"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Hero Section -->
+            <div class="container-fluid hero-section">
+                <div class="row">
+                    <div class="col-2 vertical-nav">
+                        <button class="nav-btn active">
+                            <i class="bi bi-airplane"></i>
+                            <span>Flight</span>
+                        </button>
+                        <button class="nav-btn">
+                            <i class="bi bi-box-fill"></i>
+                            <span>Hajj</span>
+                        </button>
+                        <button class="nav-btn">
+                            <i class="bi bi-box-fill"></i>
+                            <span>Um-rah</span>
+                        </button>
+                        <button class="nav-btn">
+                            <i class="bi bi-passport"></i>
+                            <span>Visa</span>
+                        </button>
+                    </div>
+                    
+                    <div class="col-10 text-center">
+                        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                            
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img class="d-block w-100" src="images/banner.png" alt="First slide">
+                                </div>
+                                <div class="carousel-item">
+                                    <img class="d-block w-100" src="images/banner.png" alt="Second slide">
+                                </div>
+                                <div class="carousel-item">
+                                    <img class="d-block w-100" src="images/banner.png" alt="Third slide">
+                                </div>
+                            </div>
+                            <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            </a>
+                            <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <!-- Visa Service -->
+                <div class="container text-center my-5">
+                    <h2 class="fw-bold">Most Popular Destination</h2>
+                    <p class="text-muted">Simplify your trip with our knowledgeable visa assistance. We take care of the paperwork so you can concentrate on your travels. You may rely on us to handle the difficult and hassle-free visa process.</p>
+
+                    
+                    
+                </div>
+
+
+
+
+        <!-- Popular Destinations -->
+    <div class="container text-center my-5">
+        <h2 class="fw-bold">Our Visa Service For You</h2>
+        <p class="text-muted">Simplify your trip with our knowledgeable visa assistance. We take care of the paperwork so you can concentrate on your travels. You may rely on us to handle the difficult and hassle-free visa process.</p>
+        
+        <div id="visaServiceSlider" class="slider">
+            <div class="slides">
+                <div class="slide">
+                    <div class="card border-0">
+                        <img src="images/Rectangle 35.png" class="card-img-top" alt="Toronto">
+                        <div class="card-body">
+                            <h5 class="card-title">Toronto</h5>
+                            <p class="card-text">⭐5 (36 reviews)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="card border-0">
+                        <img src="images/Rectangle 35.png" class="card-img-top" alt="Kathmandu">
+                        <div class="card-body">
+                            <h5 class="card-title">Kathmandu</h5>
+                            <p class="card-text">⭐3 (106 reviews)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="card border-0">
+                        <img src="images/Rectangle 35.png" class="card-img-top" alt="Dubai">
+                        <div class="card-body">
+                            <h5 class="card-title">Dubai</h5>
+                            <p class="card-text">⭐5 (156 reviews)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="card border-0">
+                        <img src="images/Rectangle 35.png" class="card-img-top" alt="Riyadh">
+                        <div class="card-body">
+                            <h5 class="card-title">Riyadh</h5>
+                            <p class="card-text">⭐4 (162 reviews)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="card border-0">
+                        <img src="images/Rectangle 35.png" class="card-img-top" alt="London">
+                        <div class="card-body">
+                            <h5 class="card-title">London</h5>
+                            <p class="card-text">⭐4.5 (120 reviews)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="card border-0">
+                        <img src="images/Rectangle 35.png" class="card-img-top" alt="Sydney">
+                        <div class="card-body">
+                            <h5 class="card-title">Sydney</h5>
+                            <p class="card-text">⭐4.8 (89 reviews)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="card border-0">
+                        <img src="images/Rectangle 35.png" class="card-img-top" alt="New York">
+                        <div class="card-body">
+                            <h5 class="card-title">New York</h5>
+                            <p class="card-text">⭐5 (300 reviews)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button id="prev" class="slider-control">Previous</button>
+            <button id="next" class="slider-control">Next</button>
+        </div>
+    </div>
+        <!-- Client Reviews -->
+        <div class="client-reviews-section">
+    <h2 class="section-title">Client reviews</h2>
+    <p class="section-subtitle">Check out what our customers have to say about their interactions with us.</p>
+    
+    <div class="reviews-slider">
+        <div class="review-card">
+            <img src="images/Ellipse 10.png" alt="Client Image" class="client-image">
+            <div class="review-content">
+                <h3 class="client-name">Oliver Jack</h3>
+                <div class="client-rating">
+                    <!-- Add star icons here -->
+                    ★★★★★
+                </div>
+                <p class="client-review">“Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur r”</p>
+            </div>
+        </div>
+        <div class="review-card">
+            <img src="images/Ellipse 10.png" alt="Client Image" class="client-image">
+            <div class="review-content">
+                <h3 class="client-name">Oliver Jack</h3>
+                <div class="client-rating">
+                    <!-- Add star icons here -->
+                    ★★★★★
+                </div>
+                <p class="client-review">“Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur r”</p>
+            </div>
+        </div>
+
+        <div class="review-card">
+            <img src="images/Ellipse 10.png" alt="Client Image" class="client-image">
+            <div class="review-content">
+                <h3 class="client-name">Oliver Jack</h3>
+                <div class="client-rating">
+                    <!-- Add star icons here -->
+                    ★★★★★
+                </div>
+                <p class="client-review">“Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur r”</p>
+            </div>
+        </div>
+
+        
+    </div>
+    
+    <!-- Optional: Add pagination controls -->
+    <div class="slider-controls">
+        <span class="control-dot"></span>
+        <span class="control-dot"></span>
+        <span class="control-dot"></span>
+    </div>
+</div>
+
+
+        <!-- Footer -->
+        <div class="authorized-section">
+    <h2 class="section-title">Authorized By</h2>
+    <p class="section-subtitle">Certified and endorsed by professionals, guaranteeing you get the best possible care.</p>
+    
+    <div class="licenses">
+        <div class="license-item">
+            <img src="images/licsense.png" alt="Trade License">
+            <p>Trade License</p>
+        </div>
+        <div class="license-item">
+            <img src="images/licsense.png" alt="Travel Agency License">
+            <p>Travel Agency License</p>
+        </div>
+        <div class="license-item">
+            <img src="images/licsense.png" alt="Operator and Travel Agency">
+            <p>Operator and Travel Agency</p>
+        </div>
+        <div class="license-item">
+            <img src="images/licsense.png" alt="Authorised by IATA">
+            <p>Authorised by IATA</p>
+        </div>
+        <div class="license-item">
+            <img src="images/licsense.png" alt="Registered at">
+            <p>Registered at</p>
+        </div>
+        <div class="license-item">
+            <img src="images/licsense.png" alt="TIN and VAT Registration">
+            <p>TIN and VAT Registration</p>
+        </div>
+    </div>
+    
+    <div class="footer-section">
+        <div class="footer-logo">
+            <img src="path-to-logo.png" alt="Ziyaaarah International">
+            <p>Ziyaaarah International, the nation's pioneering online travel aggregator (OTA), is committed to facilitating travel for all, realizing our aspirations along the way.</p>
+        </div>
+        
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>Phone: +880 1995 166 466</p>
+            <p>Email: ziyaaarah@gmail.com</p>
+            <p>WhatsApp: Message Us</p>
+            <div class="social-icons">
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-twitter"></i></a>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-whatsapp"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-office">
+            <h3>Dhaka Office</h3>
+            <p>Address: Branch-1: 1A (Ground Floor), House-34, Road-01, Sector-12, Uttara, Dhaka-1230.</p>
+            <a href="#" class="view-map">View Map</a>
+        </div>
+        
+        <div class="footer-payment">
+            <h3>We accept</h3>
+            <div class="payment-icons">
+                <img src="images/bkash 2.png" alt="AMEX">
+                <img src="images/bkash 2.png" alt="Visa">
+                <img src="images/bkash 2.png" alt="MasterCard">
+                <img src="images/bkash 2.png" alt="bKash">
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2024 Inovium Technologies. All rights reserved.</p>
+    </div>
+</div>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+            <!-- <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script> -->
+            <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script> -->
+        <script>
+            const slides = document.querySelector('.slides');
+                const slide = document.querySelectorAll('.slide');
+                const prevButton = document.getElementById('prev');
+                const nextButton = document.getElementById('next');
+
+                let index = 0;
+                const totalSlides = slide.length;
+                const visibleSlides = 4;
+                const maxIndex = totalSlides - visibleSlides;
+
+                function showSlide(n) {
+                    index += n;
+
+                    if (index > maxIndex) {
+                        index = 0; 
+                    } else if (index < 0) {
+                        index = maxIndex; 
+                    }
+
+                    slides.style.transform = `translateX(${-index * (100 / visibleSlides)}%)`;
+                }
+
+                nextButton.addEventListener('click', () => {
+                    showSlide(1);
+                });
+
+                prevButton.addEventListener('click', () => {
+                    showSlide(-1);
+                });
+
+                
+                window.addEventListener('resize', () => {
+                    showSlide(0); 
+                });
+
+                // Auto-slide functionality
+                function autoSlide() {
+                    showSlide(1); 
+                }
+
+                
+                let autoSlideInterval = setInterval(autoSlide, 3000);
+
+                
+                slides.addEventListener('mouseover', () => {
+                    clearInterval(autoSlideInterval);
+                });
+
+                
+                slides.addEventListener('mouseout', () => {
+                    autoSlideInterval = setInterval(autoSlide, 3000);
+                });
+
+        </script>
+    </body>
+</html>

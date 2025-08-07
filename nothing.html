@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Travel Agency</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+            crossorigin="anonymous">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+            rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="logo.png" alt="Logo" width="50">
+                </a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active"
+                                href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">About</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">Support</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#"
+                                id="servicesDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Services
+                            </a>
+                            <ul class="dropdown-menu"
+                                aria-labelledby="servicesDropdown">
+
+                                <li class="dropdown-submenu">
+                                    <a class="dropdown-item dropdown-toggle"
+                                        href="#">Documentation</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item"
+                                                href="#">BRC</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="#">NID</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="#">Passport Issue</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="#">Notary</a></li>
+                                    </ul>
+                                </li>
+                                <li><a class="dropdown-item" href="#">Visa
+                                        Proceeding</a></li>
+                                <li class="dropdown-submenu">
+                                    <a class="dropdown-item dropdown-toggle"
+                                        href="#">Ticketing</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item"
+                                                href="#">Air Ticket</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="#">Railway Ticket</a></li>
+                                    </ul>
+                                </li>
+                                <li><a class="dropdown-item"
+                                        href="#">Hajj</a></li>
+                                <li><a class="dropdown-item"
+                                        href="#">Umrah</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav ms-3">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i
+                                    class="bi bi-facebook"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i
+                                    class="bi bi-twitter"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i
+                                    class="bi bi-instagram"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i
+                                    class="bi bi-youtube"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+
+        <div class="container mt-4">
+            <div class="card p-4">
+                <div class="row">
+                    <div class="col-4">
+                        <select class="form-select p-2" aria-label="Select Country">
+                            <option selected>Select a Country</option>
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                          </select>
+                    </div>
+                    <div class="col-4">
+                        <input type="text" class="form-control p-2" id="name" placeholder="Enter Visa Type">
+                    </div>
+                    <div class="col-4">
+                        <center><button class="btn btn-primary p-2"><i class="bi bi-search p-2"></i></button></center>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mt-4">
+            <div class="card p-4" style="background-color: #D0EAFF;">
+                <div class="row">
+                    <div class="col-7">
+                        <h1>
+                            Visa Processing Made Easy
+                        </h1>
+                        <p style="color: grey;">
+                            Simplified Visa Options for a Stress-Free Travel Experience Here's Where Your Journey to World Destinations Begins
+                        </p>
+                    </div>
+                    <div class="col-2"></div>
+                    <div class="col-3">
+                        <button type="button" class="btn btn-warning btn-lg mx-2 my-4" style="color: white; background-color: #FE880A;">Request Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mt-4">
+            <div class="row" style="color: grey;">
+                <div class="col-3">
+                    <p>
+                        Capital City
+                    </p>
+                    <p>
+                        Local  Time                                      
+                    </p>
+                </div>
+                <div class="col-3">
+                    <p>
+                        Bangkok
+                    </p>
+                    <p>
+                        GMT + 7
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="authorized-section">
+
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="path-to-logo.png" alt="Ziyaaarah International">
+                    <p>Ziyaaarah International, the nation's pioneering online
+                        travel aggregator (OTA), is committed to facilitating
+                        travel for all, realizing our aspirations along the
+                        way.</p>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p>Phone: +880 1995 166 466</p>
+                    <p>Email: ziyaaarah@gmail.com</p>
+                    <p>WhatsApp: Message Us</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-office">
+                    <h3>Dhaka Office</h3>
+                    <p>Address: Branch-1: 1A (Ground Floor), House-34, Road-01,
+                        Sector-12, Uttara, Dhaka-1230.</p>
+                    <a href="#" class="view-map">View Map</a>
+                </div>
+
+                <div class="footer-payment">
+                    <h3>We accept</h3>
+                    <div class="payment-icons">
+                        <img src="images/bkash 2.png" alt="AMEX">
+                        <img src="images/bkash 2.png" alt="Visa">
+                        <img src="images/bkash 2.png" alt="MasterCard">
+                        <img src="images/bkash 2.png" alt="bKash">
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 Inovium Technologies. All rights reserved.</p>
+            </div>
+        </div>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
+        <!-- <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script> -->
+        <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script> -->
+
+    </body>
+</html>
